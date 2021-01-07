@@ -5,9 +5,8 @@ My component are organized as follows:
 * `Root`
    * `App`
       * `NavBar`
-            * `SearchComponent`
+         * `SearchComponent` (Displayed depending on !!session)
       * (main component will be rendered here)
-      * `Footer`
 
 * `/` (If logged off)
    * `Splash`
